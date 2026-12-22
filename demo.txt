@@ -1,1 +1,4 @@
 Nursery Management System Project
+
+This is my Nursery Management System project.
+It helps manage nursery plants and customer information.
