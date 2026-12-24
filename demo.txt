@@ -2,3 +2,6 @@ Nursery Management System Project
 
 This is my Nursery Management System project.
 It helps manage nursery plants and customer information.
+
+New Feature: Plant and Customer Management.
+The system helps users manage nursery plants and customer information easily.
